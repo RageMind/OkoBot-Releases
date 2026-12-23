@@ -30,8 +30,8 @@ curl -fsSL https://raw.githubusercontent.com/RageMind/OkoBot-Releases/main/upgra
   set -e
   mkdir -m 700 /opt/okobot
   cd /opt/okobot
-  curl -fsSL --retry 3 https://raw.githubusercontent.com/RageMind/OkoBot-Releases/main/OkoBot-0.2.0.tar.gz -o pkg
-  echo "bf1378ae93e4d7a15ac545d6218111cbdf19b131d97646067a3c2562e27d25dd  pkg" | sha256sum -c -
+  curl -fsSL --retry 3 https://raw.githubusercontent.com/RageMind/OkoBot-Releases/main/OkoBot-0.2.0-r1.tar.gz -o pkg
+  echo "e0082babf6f9859c03184f812abbcf13f720f89f713be8c883ee434688e1e6fc  pkg" | sha256sum -c -
   tar xzf pkg
   bash install.sh
 )
